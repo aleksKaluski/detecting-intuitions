@@ -1,0 +1,32 @@
+[
+  {
+    "doi": "",
+    "isbn": "0674598466",
+    "category": "Philosophy of Language",
+    "text": "The example of the name \"Plato\" may help to clarify the way names\nwork according to these theories. \"Plato\" refers to an object because it contains or is the abbreviation of a definite description. \"The man who was a\nstudent of Socrates and taught Aristotle,\" is such a definite description that\nseems to pick out the object we would normally want to refer to by the\nname \"Plato.\" This definite description is the sense in which the name is\nused. A name may have more than one sense, but only one sense can be\nmeant in any one use of the name. A descriptive sentence containing the\nname \"Plato\" asserts that what is referred to by the intended sense of this\nname has the properties indicated by the predicate of that sentence, or if\nthe subject is predicated as the referent of a definite description, then the\nsentence asserts that the predicate description picks out the same object as\nthe definite description which is the sense of the name used as the subject.\nTake the sentence \"Plato is my favorite philosopher.\" According to Frege's\ntheory, this sentence seems to show that the sense of \"Plato,\" \"the man who\nwas a student of Socrates and taught Aristotle,\" picks out the same object\nas the predicate description, \"my favorite philosopher.\" Russell's theory\nmakes this work more directly. The sentence, according to Russell, should\nbe understood as \"the object which was a man, learned from Socrates, and\ntaught Aristotle, is the same object as my favorite philosopher.\" So, generally, Frege and Russell assert that a name serves only to pick out an object\nby means of an inherent definite description."
+  },
+  {
+    "doi": "10.1093/analys/23.6.121",
+    "isbn": "",
+    "category": "Epistemology",
+    "text": "Suppose that Smith and Jones have applied for a certain job. Andsuppose that Smith has strong evidence for the following conjunctiveproposition:(d) Jones is the man who will get the job, and Jones has ten coins inhis pocket.Smith's evidence for (d) might be that the president of the companyassured him that Jones would in the end be selected, and that he,Smith, had counted the coins in Jones's pocket ten minutes ago.Proposition (d) entails:(e) The man who will get the job has ten coins in his pocket.Let us suppose that Smith sees the entailment from (d) to (e), and accepts(e) on the grounds of (d), for which he has strong evidence. In thiscase, Smith is clearly justified in believing that (e) is true.But imagine, further, that unknown to Smith, he himself, not Jones,will get the job. And, also, unknown to Smith, he himself has ten coinsin his pocket. Proposition (e) is then true, though proposition (d),from which Smith inferred (e), is false. In our example, then, all of thefollowing are true: (i) (e) is true, (ii) Smith believes that (e) is true, and(iii) Smith is justified in believing that (e) is true. But it is equally clearthat Smith does not know that (e) is true; for (e) is true in virtue of thenumber of coins in Smith's pocket, while Smith does not know howmany coins are in Smith's pocket, and bases his belief in (e) on a countof the coins in Jones's pocket, whom he falsely believes to be the manwho will get the job."
+  },
+  {
+    "doi": "",
+    "isbn": "1234",
+    "category": "Ethics",
+    "text": "Duis dapibus sollicitudin aliquam. Integer dictum aliquam turpis at tempus. Maecenas tristique id mauris efficitur porta. Quisque rutrum nunc at felis elementum, sed tincidunt ante volutpat. Proin elementum commodo accumsan. Vivamus laoreet libero efficitur erat efficitur scelerisque. Phasellus dignissim risus eget nisl accumsan, at dictum nunc gravida. Nulla id tellus elementum, blandit mauris eget, porta mi. Vestibulum commodo tempor urna. Ut eu mi justo. Pellentesque non tincidunt libero."
+  },
+  {
+    "doi": "1232332",
+    "isbn": "",
+    "category": "Ontology",
+    "text": "Aliquam suscipit, ligula sit amet mattis rhoncus, arcu sem lobortis odio, ut dapibus massa odio feugiat dui. In nec convallis ligula. Donec nec est scelerisque eros consequat lobortis quis et mi. Etiam vel enim vel purus congue elementum vel ut urna. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Donec rutrum, ipsum a sollicitudin placerat, lectus mi accumsan metus, sit amet vestibulum orci tellus et dolor. Nullam elit lectus, vestibulum non odio vitae, fermentum condimentum erat. Cras id odio vitae nisl rutrum ullamcorper. Suspendisse accumsan nibh tincidunt eleifend efficitur. Vestibulum et mattis sem. Duis ornare lorem libero, ut cursus ipsum dapibus in. Donec dictum in ex id porttitor. In nunc augue, suscipit vel nulla sit amet, dictum efficitur purus. Aenean ac finibus ante, et volutpat orci. Sed rutrum dui quis risus malesuada, efficitur maximus elit bibendum. Nulla cursus tempus nibh."
+  },
+  {
+    "doi": "12234",
+    "isbn": "123234",
+    "category": "Ethics",
+    "text": "Vestibulum ipsum lorem, dapibus nec aliquam sit amet, convallis vitae diam. Ut fringilla odio eu rutrum tempus. Praesent ultricies porttitor ante, in mollis risus rhoncus sit amet. In tellus ex, sagittis non nulla id, consequat placerat nisi. Ut vel porttitor dui. Nunc sed massa a purus condimentum volutpat. Duis ornare fermentum purus. Integer eget accumsan tellus, et efficitur lacus. Nunc non ligula quam. Integer ut lacinia nisi. Nam luctus aliquam sem, sed scelerisque dolor interdum ut. Donec vel augue suscipit, consectetur dui ac, finibus erat. Curabitur hendrerit tortor lacinia nulla cursus, ac volutpat dolor dignissim. Donec scelerisque turpis id nisi ultricies consectetur. Nulla viverra est et arcu hendrerit, non vehicula risus finibus. Aenean blandit faucibus tristique."
+  }
+]
