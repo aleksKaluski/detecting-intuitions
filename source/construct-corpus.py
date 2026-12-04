@@ -8,6 +8,7 @@ import tkinter as tk
 from tkinter import ttk
 import json
 import os
+import uuid
 import sys
 from pathlib import Path
 
@@ -16,7 +17,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))   
 os.chdir(ROOT) 
 
-from helpers import check_file_existence
+
+file_id = str(uuid.uuid4())[:4]
+file_path=Path("data") / f"raw_data{file_id}.json"
 
 
 def select(event) -> None:
@@ -39,8 +42,6 @@ def approve() -> None:
     2) refreshes the window
     3) saves the result in JSON file
     """
-
-    file_path=r"data\raw_data.json"
     
     doi = doi_entry.get().strip()
     isbn = isbn_entry.get().strip()
