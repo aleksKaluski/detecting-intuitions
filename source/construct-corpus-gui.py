@@ -18,8 +18,22 @@ sys.path.insert(0, str(ROOT))
 os.chdir(ROOT) 
 
 
-file_id = str(uuid.uuid4())[:4]
-file_path=Path("data") / f"raw_data{file_id}.json"
+from source.helpers import check_file_existence
+import argparse
+
+parser = argparse.ArgumentParser(description="Arguments for construct-corpus-gui.py")
+parser.add_argument("json_path",
+                    nargs="?",
+                    default=None,
+                    help="Path to an existing JSON corpus (e.g. from construct-corpus-from-csv.py). If omitted, a new file is created.")
+args = parser.parse_args()
+
+if args.json_path:
+    check_file_existence(args.json_path)
+    file_path = Path(args.json_path)
+else:
+    file_id = str(uuid.uuid4())[:4]
+    file_path=Path("data") / f"raw_data_{file_id}.json"
 
 
 def select(event) -> None:

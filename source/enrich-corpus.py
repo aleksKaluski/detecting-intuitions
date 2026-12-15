@@ -6,8 +6,6 @@ provider (ISBN). The code doesn't need an API key and saves results automaticall
 import sys
 from pathlib import Path
 import os
-from datetime import datetime, date, timedelta
-from colorama import Fore, Style
 
 
 # resolves imports and files
@@ -22,6 +20,8 @@ from requests import ConnectionError, TooManyRedirects
 import uuid
 from source.helpers import check_file_existence
 from dotenv import load_dotenv
+from datetime import datetime, date, timedelta
+from colorama import Fore, Style
 
 
 # load env
@@ -239,6 +239,7 @@ def enrich_metadata(file_path: str):
 
                 # organize it!
                 organized_metadata = organize_doi_metadata(metadata=metadata, entity_id=entity_id)
+                organized_metadata.update({"text": record["text"], "category": record["category"]})
 
                 # add to the output file
                 if organized_metadata["doi"] is not None:
@@ -251,6 +252,8 @@ def enrich_metadata(file_path: str):
                 metadata = query_single_isbn(isbn=isbn)
 
                 organized_metadata = organize_isbn_metadata(metadata=metadata, entity_id=entity_id)
+                organized_metadata.update({"text": record["text"], "category": record["category"]})
+
                 if organized_metadata["doi"] is not None:
                     enriched_json.append(organized_metadata)
                     isbn_counter += 1
@@ -268,5 +271,5 @@ def enrich_metadata(file_path: str):
     print(f"Fetched {isbn_counter + doi_counter} records. It contains {doi_counter} DOI records and {isbn_counter} ISBN records")
 
 
-enrich_metadata(file_path='data/raw_data.json')
+enrich_metadata(file_path='data/raw_data_33e6.json')
 
