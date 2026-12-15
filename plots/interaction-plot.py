@@ -15,24 +15,15 @@ import json
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
+from matplotlib.ticker import PercentFormatter
 import argparse
 
 
 
 def main(argv=None):
-
-
     parser = argparse.ArgumentParser(description="Arguments for drawing the interaction plot")
-    parser.add_argument("corpus_path",
-                         help="Path to corpus.")
-    
-    parser.add_argument("prompts_path",
-                         help="Path to JSON with prompts")
-    
-    parser.add_argument("--chosen_prompts",
-                        nargs="+",
-                        default=["all"],
-                        help="Give list of chosen prompts to test e.g. --chosen_prompts sui-generis dispositions")
+    parser.add_argument("models_output_path",
+                         help="Path to the results yield by the model as JSON files eg. 'data/model_outputs'.")
 
     args = parser.parse_args(argv)    
             
@@ -51,8 +42,7 @@ def main(argv=None):
 
 
     # gather the data
-    directory = "data/model_outputs"
-        
+    directory = args.models_output_path
     for file in os.listdir(directory):
         filename = os.fsdecode(file)
 
@@ -63,16 +53,37 @@ def main(argv=None):
                 data = json.load(f)
                 data_dict.append({"model": data.get("model"), 
                                 "intution": data.get("label_name"),
-                                "score": count_score(data.get("classification_results"))
+                                "score": count_score(data.get("classification_results")),
+                                "confidence": [elt["confidence"] for elt in data.get("classification_results")]
                                 })
 
 
-    # print(json.dumps(data_dict, indent=2, ensure_ascii=False))
-
     # create df 
     df = pd.DataFrame(data_dict)
-    print(df.head())
 
-    sns.pointplot(data=df, x="model", y="score", hue="score")
+    # prepare the plot
+
+    sns.set_theme(style="ticks")
+
+    ax = sns.pointplot(data=df,
+                        x="intution",
+                        y="score",
+                        hue="model",
+                        dodge=True,
+                        errorbar=None,
+                        marker="o",
+                        markersize=8)
+    
+    sns.move_legend(ax, "upper center", bbox_to_anchor=(0.5, -0.15), ncol=2, frameon=False)
+    plt.ylim(0, 1)
+    ax.yaxis.set_major_formatter(PercentFormatter(1))
+
+    plt.xlabel("Accounts of intuitions")
+    plt.ylabel("% of intuition-based texts")
+    plt.title("Interaction Plot")
+
+    plt.tight_layout()
     plt.show()
 
+if __name__ == "__main__":
+    main()
