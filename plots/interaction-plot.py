@@ -1,5 +1,5 @@
 """
-This script creates interaction plot of the data.
+This script creates interaction plot.
 """
 
 import sys
@@ -72,7 +72,9 @@ def main(argv=None):
                         dodge=True,
                         errorbar=None,
                         marker="o",
-                        markersize=8)
+                        markersize=8,
+                        )
+
     
     sns.move_legend(ax, "upper center", bbox_to_anchor=(0.5, -0.15), ncol=2, frameon=False)
     plt.ylim(0, 1)
