@@ -28,10 +28,7 @@ def main(argv=None):
     
 
     args = parser.parse_args(argv)    
-
-
     csv_path = args.csv_path
-
     raw_jason_content = []
 
     with open(csv_path, newline="", encoding="utf-8") as f:

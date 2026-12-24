@@ -7,7 +7,7 @@ from pathlib import Path
 import os
 
 # resolves imports and files
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT))   
 os.chdir(ROOT) 
 
@@ -15,9 +15,7 @@ import json
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
-from matplotlib.ticker import PercentFormatter
 import argparse
-from sklearn.metrics import confusion_matrix
 from itertools import combinations
 from sklearn.metrics import cohen_kappa_score
 

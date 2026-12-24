@@ -17,8 +17,6 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))   
 os.chdir(ROOT) 
 
-
-from source.helpers import check_file_existence
 import argparse
 
 parser = argparse.ArgumentParser(description="Arguments for construct-corpus-gui.py")
@@ -29,7 +27,6 @@ parser.add_argument("json_path",
 args = parser.parse_args()
 
 if args.json_path:
-    check_file_existence(args.json_path)
     file_path = Path(args.json_path)
 else:
     file_id = str(uuid.uuid4())[:4]
